@@ -1,6 +1,12 @@
 # ⚡ Purushottam Sharma (proelecttro)
 
 <p align="center">
+  <a href="./christmas/xmas.py"><img src="./christmas/tree.gif" width="900" alt="A rotating terminal Christmas tree with falling snow and fireworks" /></a>
+  <br />
+  <a href="./christmas/xmas.py">Run the tree in your terminal</a> &middot; <code>python3 xmas.py</code>
+</p>
+
+<p align="center">
   <img src="https://capsule-render.vercel.app/api?type=venom&color=0:000000,100:0f3460&height=300&section=header&text=PRO-ELECTRO&fontSize=50&fontColor=00F7FF&animation=twinkling&fontAlignY=40" />
 </p>
 
