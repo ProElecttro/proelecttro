@@ -33,9 +33,11 @@
 <details open>
 <summary><strong>Inside the dispatch algorithm · Watch the 20-second walkthrough</strong></summary>
 
-![Udaan searches neighboring pincodes, removes repeated paths per SOS, escalates severe requests across two rings and stops when no eligible areas remain.](./udaan/algorithm.gif)
+![The map zooms out as a severe SOS expands to neighboring pincodes. Two paths reach the same area, which enters the queue once. A second SOS in the same pincode independently finds a responder.](./udaan/dispatch-map.gif)
 
-**Why two timers?** The ring timeout controls when to expand the search. A separate window of about two seconds lets a substantially closer cadet replace the first to accept. The sparse and dense waits illustrate a tuning idea. The project specifies no fixed formula.
+**Why does B keep searching when A stops?** Each SOS has its own set of visited pincodes. A reaches its search limit without a reply. B can still alert cadets in the same area and compare their locations when they accept.
+
+**Why two timers?** The ring timeout controls when to expand. Udaan’s design considers shorter waits in sparse areas and longer waits in dense ones. A separate window of about two seconds lets a substantially closer cadet replace the first to accept.
 
 **What happens if a cadet moves?** Each SOS tracks visited pincodes. A cadet who changes pincodes during a search could still get a second alert. [Tracking individual cadet IDs is a proposed improvement.](https://github.com/ProElecttro/Udaan-The-First-Responder#16-preventing-duplicate-cadet-notifications)
 
