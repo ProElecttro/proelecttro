@@ -109,7 +109,7 @@ Hardware ↔ Firmware ↔ Systems ↔ Performance
 
 ## 🐍 Contribution Snake
 <p align="center">
-  <img src="github-contribution-grid-snake-dark.svg" alt="Snake Animation" />
+  <img src="https://raw.githubusercontent.com/ProElecttro/proelecttro/output/github-contribution-grid-snake-dark.svg" alt="Snake moving through ProElecttro’s GitHub contributions" />
 </p>
 
 
