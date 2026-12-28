@@ -30,6 +30,17 @@
 
 [![Udaan dispatch simulation. Eight local cadets receive an SOS. When no one accepts, the search expands to three neighboring pincodes. Cadet C replies last within two seconds but is closest at 3 km and gets assigned.](./udaan/dispatch.gif)](https://github.com/ProElecttro/Udaan-The-First-Responder)
 
+<details>
+<summary><strong>Inside the dispatch algorithm · Watch the 20-second walkthrough</strong></summary>
+
+![Udaan searches neighboring pincodes, removes repeated paths per SOS, escalates severe requests across two rings and stops when no eligible areas remain.](./udaan/algorithm.gif)
+
+**Why two timers?** The ring timeout controls when to expand the search. A separate window of about two seconds lets a substantially closer cadet replace the first to accept. The sparse and dense waits illustrate a tuning idea. The project specifies no fixed formula.
+
+**What happens if a cadet moves?** Each SOS tracks visited pincodes. A cadet who changes pincodes during a search could still get a second alert. [Tracking individual cadet IDs is a proposed improvement.](https://github.com/ProElecttro/Udaan-The-First-Responder#16-preventing-duplicate-cadet-notifications)
+
+</details>
+
 [Explore the dispatch algorithm →](https://github.com/ProElecttro/Udaan-The-First-Responder#7-pseudocode) · [How the two-second window works](https://github.com/ProElecttro/Udaan-The-First-Responder#13-candidate-selection-window)
 
 ---
