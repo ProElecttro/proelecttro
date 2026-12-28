@@ -24,6 +24,16 @@
 
 ---
 
+## 🚑 Udaan · NCC First Responder
+
+**Who gets the SOS if the closest cadet replies last?** This 20-second simulation follows one request through Chennai, from the first local alert to live tracking and chat.
+
+[![Udaan dispatch simulation. Eight local cadets receive an SOS. When no one accepts, the search expands to three neighboring pincodes. Cadet C replies last within two seconds but is closest at 3 km and gets assigned.](./udaan/dispatch.gif)](https://github.com/ProElecttro/Udaan-The-First-Responder)
+
+[Explore the dispatch algorithm →](https://github.com/ProElecttro/Udaan-The-First-Responder#7-pseudocode) · [How the two-second window works](https://github.com/ProElecttro/Udaan-The-First-Responder#13-candidate-selection-window)
+
+---
+
 ## 🧠 ABOUT
 
 ```text
