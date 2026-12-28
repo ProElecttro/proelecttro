@@ -24,26 +24,13 @@
 
 ---
 
-## 🚑 Udaan · NCC First Responder
+## 🚑 Udaan · First responder platform
 
-**Who gets the SOS if the closest cadet replies last?** This 20-second simulation follows one request through Chennai, from the first local alert to live tracking and chat.
+I helped build Udaan at IIT Madras to connect people in an emergency with nearby National Cadet Corps (NCC) cadets.
 
-[![Udaan dispatch simulation. Eight local cadets receive an SOS. When no one accepts, the search expands to three neighboring pincodes. Cadet C replies last within two seconds but is closest at 3 km and gets assigned.](./udaan/dispatch.gif)](https://github.com/ProElecttro/Udaan-The-First-Responder)
+[![Udaan simulation. You send an SOS. Arun answers first from 9.8 km away. Mira replies within two seconds from 3.2 km away, so Udaan sends her and shows her live location.](./udaan/one-sos.gif)](https://github.com/ProElecttro/Udaan-The-First-Responder)
 
-<details open>
-<summary><strong>Inside the dispatch algorithm · Watch the 20-second walkthrough</strong></summary>
-
-![The map zooms out as a severe SOS expands to neighboring pincodes. Two paths reach the same area, which enters the queue once. A second SOS in the same pincode independently finds a responder.](./udaan/dispatch-map.gif)
-
-**Why does B keep searching when A stops?** Each SOS has its own set of visited pincodes. A reaches its search limit without a reply. B can still alert cadets in the same area and compare their locations when they accept.
-
-**Why two timers?** The ring timeout controls when to expand. Udaan’s design considers shorter waits in sparse areas and longer waits in dense ones. A separate window of about two seconds lets a substantially closer cadet replace the first to accept.
-
-**What happens if a cadet moves?** Each SOS tracks visited pincodes. A cadet who changes pincodes during a search could still get a second alert. [Tracking individual cadet IDs is a proposed improvement.](https://github.com/ProElecttro/Udaan-The-First-Responder#16-preventing-duplicate-cadet-notifications)
-
-</details>
-
-[Explore the dispatch algorithm →](https://github.com/ProElecttro/Udaan-The-First-Responder#7-pseudocode) · [How the two-second window works](https://github.com/ProElecttro/Udaan-The-First-Responder#13-candidate-selection-window)
+[How Udaan finds a responder →](https://github.com/ProElecttro/Udaan-The-First-Responder)
 
 ---
 
