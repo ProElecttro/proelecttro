@@ -28,7 +28,7 @@
 
 I helped build Udaan at IIT Madras to connect people in an emergency with nearby National Cadet Corps (NCC) cadets.
 
-[![Udaan simulation. You send an SOS. Arun answers first from 9.8 km away. Mira replies within two seconds from 3.2 km away, so Udaan sends her and shows her live location.](./udaan/one-sos.gif)](https://github.com/ProElecttro/Udaan-The-First-Responder)
+[![Udaan simulation. A severe SOS spreads from 600034 to three neighboring pincodes. Udaan searches a shared neighbor once and invites inactive cadets in the previous areas. Mira accepts within two seconds and is much closer than the first responder, so Udaan sends her.](./udaan/pincode-search.gif)](https://github.com/ProElecttro/Udaan-The-First-Responder)
 
 [How Udaan finds a responder →](https://github.com/ProElecttro/Udaan-The-First-Responder)
 
