@@ -30,7 +30,7 @@
 
 [![Udaan dispatch simulation. Eight local cadets receive an SOS. When no one accepts, the search expands to three neighboring pincodes. Cadet C replies last within two seconds but is closest at 3 km and gets assigned.](./udaan/dispatch.gif)](https://github.com/ProElecttro/Udaan-The-First-Responder)
 
-<details>
+<details open>
 <summary><strong>Inside the dispatch algorithm · Watch the 20-second walkthrough</strong></summary>
 
 ![Udaan searches neighboring pincodes, removes repeated paths per SOS, escalates severe requests across two rings and stops when no eligible areas remain.](./udaan/algorithm.gif)
