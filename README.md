@@ -15,7 +15,8 @@ I write firmware for energy meters at **Texas Instruments**. At **Google**, I wo
 
 ## 🚑 Udaan · First responder platform
 
-I helped build Udaan at IIT Madras to connect people in an emergency with nearby National Cadet Corps (NCC) cadets.
+I built end to end backend of Udaan for Indian National Cadet Corps (NCC) Organization. 
+I built the core of this project 'emergency Cadet dispatch system'
 
 [![Udaan simulation. A severe SOS spreads from 600034 to three neighboring pincodes. Udaan searches a shared neighbor once and invites inactive cadets in the previous areas. Mira accepts within two seconds and is much closer than the first responder, so Udaan sends her.](./udaan/pincode-search.gif)](https://github.com/ProElecttro/Udaan-The-First-Responder)
 
